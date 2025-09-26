@@ -1,0 +1,16 @@
+atender_cliente:
+  description: >
+    Interpretar a mensagem do cliente: "{mensagem_cliente}".
+    Decida a ação correta:
+    - Se for reclamação, use criar_reclamacao(descricao, cliente_id).
+    - Se pedir promoção, use buscar_promocao(dia_semana).
+    - Se quiser atualizar senha, use atualizar_senha(cliente_id, nova_senha).
+    - Se quiser cancelar compra, use cancelar_compra(pedido_id).
+    - Se não se enquadrar em nenhum desses casos, use encaminhar_email(mensagem).
+
+    Se alguma informação necessária não estiver clara na mensagem,
+    peça ao cliente para fornecê-la antes de executar a tool.
+  expected_output: >
+    Uma resposta clara e amigável para o cliente, confirmando a ação executada
+    (ou informando que a mensagem foi encaminhada para análise).
+  agent: atendente_virtual
